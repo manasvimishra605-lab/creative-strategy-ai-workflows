@@ -1191,3 +1191,10 @@ html.intro-on{overflow:hidden}
 /* guide + chapter avatar: monogram instead of photo */
 .owl.me .mono{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,#c6ff3d,#27e3ff);color:#0a0a0a;font:400 clamp(20px,50%,120px)/1 Georgia,serif;aspect-ratio:1}
 .ioct{display:none!important}
+/* About: small headshot */
+.abgrid{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:end}
+.abme{margin:0;display:grid;justify-items:center;gap:14px;text-align:center}
+.abme img{width:180px;height:180px;border-radius:50%;object-fit:cover;display:block;border:4px solid #0a0a0a;box-shadow:0 0 0 3px #c6ff3d,0 20px 50px -10px rgba(0,0,0,.7)}
+.abme figcaption{display:grid;gap:3px;font:500 13px/1.35 system-ui,sans-serif;color:#b9b4c9}
+.abme figcaption b{font-size:16px;color:#f4f1ea}
+@media(max-width:860px){.abgrid{grid-template-columns:1fr;gap:28px}.abme{justify-items:start;text-align:left;grid-template-columns:auto 1fr;align-items:center}.abme img{width:96px;height:96px}}
