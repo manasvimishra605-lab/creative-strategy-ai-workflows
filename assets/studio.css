@@ -1198,3 +1198,16 @@ html.intro-on{overflow:hidden}
 .abme figcaption{display:grid;gap:3px;font:500 13px/1.35 system-ui,sans-serif;color:#b9b4c9}
 .abme figcaption b{font-size:16px;color:#f4f1ea}
 @media(max-width:860px){.abgrid{grid-template-columns:1fr;gap:28px}.abme{justify-items:start;text-align:left;grid-template-columns:auto 1fr;align-items:center}.abme img{width:96px;height:96px}}
+
+/* link to the 3D ride */
+.nband{max-width:1320px;margin:0 auto;padding:48px 24px 8px}
+.nband a{position:relative;display:block;overflow:hidden;border-radius:18px;color:#fff6e6;text-decoration:none;background:#0b0620}
+.nband img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.nband a:hover img{transform:scale(1.04)}
+.nband .nt{position:absolute;inset:auto 0 0;padding:120px 32px 30px;display:grid;gap:10px;justify-items:start;background:linear-gradient(0deg,#0b0620f2,#0b062000)}
+.nband b{font:850 clamp(2.2rem,4.6vw,4.4rem)/.95 var(--sans);font-stretch:90%;letter-spacing:-.02em}
+.nband .nt span{max-width:44ch;font-size:17px;line-height:1.45}
+.nband em{font-style:normal;font-weight:750;padding:12px 22px;border-radius:99px;background:#ffc94d;color:#24103a;margin-top:4px}
+.nband a:focus-visible{outline:3px solid #ffc94d;outline-offset:4px}
+@media(max-width:600px){.nband{padding:32px 16px 0}.nband img{aspect-ratio:1/1;object-position:66% 50%}.nband .nt{position:relative;margin-top:-56px;padding:44px 20px 22px;background:linear-gradient(0deg,#0b0620 82%,#0b062000)}.nband .nt span{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.nband img{transition:none}}
